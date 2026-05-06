@@ -15,14 +15,14 @@
     "release": "bumpp -r"
   },
   "dependencies": {
-    "@biomejs/biome": "^1.8.3",
+    "@biomejs/biome": "^1.9.4",
     "@penjj/biome-config": "^0.4.0",
     "@penjj/tsconfig": "^0.4.0",
-    "lint-staged": "^15.2.9",
-    "simple-git-hooks": "^2.11.1",
-    "typescript": "^5.5.4",
+    "lint-staged": "^15.5.2",
+    "simple-git-hooks": "^2.13.1",
+    "typescript": "^5.9.3",
     "unbuild": "^2.0.0",
-    "vitest": "^2.0.5",
+    "vitest": "^2.1.9",
     "vue-commitlint": "^0.1.0"
   },
   "packageManager": "pnpm@9.5.0",
@@ -37,7 +37,7 @@
     "node": ">=18"
   },
   "devDependencies": {
-    "bumpp": "^9.5.1"
+    "bumpp": "^9.11.1"
   },
   "version": "0.0.4"
 }
